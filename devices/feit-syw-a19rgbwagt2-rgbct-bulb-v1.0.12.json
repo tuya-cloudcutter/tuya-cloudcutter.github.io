@@ -1,15 +1,15 @@
 {
-	"manufacturer": "Feit Electric",
-	"name": "LEDR6/RGBW/AG 6in RGBCT Downlight (WB3L/BK7231T) v1.0.3",
+	"manufacturer": "Feit",
+	"name": "SYW-A19RGBWAGT2 RGBCT Bulb v1.0.12",
 	"key": "keydpkw438xwpdtm",
 	"ap_ssid": "SmartLife",
 	"github_issues": [],
 	"image_urls": [],
 	"profiles": [
-		"oem-bk7231s-light-ty-olddp-1.0.3-sdk-2.0.0-30.05"
+		"oem-bk7231s-light-ty-olddp-1.0.12-sdk-2.0.0-30.06"
 	],
 	"schemas": {
-		"000001dk4r": [
+		"000002ku4r": [
 			{
 				"mode": "rw",
 				"property": {
@@ -118,48 +118,48 @@
 	"device_configuration": {
 		"Jsonver": "1.1.6",
 		"b_lv": 1,
-		"b_pin": 26,
+		"b_pin": 24,
 		"brightmax": 100,
-		"brightmin": 10,
+		"brightmin": 5,
 		"c_lv": 1,
 		"c_pin": 7,
-		"cagt": 20,
+		"cagt": 14,
 		"category": "0505",
 		"cmod": "rgbcw",
 		"colormax": 100,
 		"colormin": 10,
-		"crc": 87,
+		"crc": 3,
 		"cwmaxp": 100,
-		"cwtype": 1,
+		"cwtype": 0,
 		"defbright": 100,
 		"defcolor": "c",
 		"deftemp": 0,
 		"dmod": 0,
 		"g_lv": 1,
-		"g_pin": 24,
+		"g_pin": 26,
 		"gmkb": 60,
 		"gmkg": 60,
 		"gmkr": 80,
 		"gmwb": 75,
 		"gmwg": 70,
 		"gmwr": 100,
-		"module": "WB3L",
-		"onoffmode": 0,
+		"module": "WB2L",
+		"onoffmode": 1,
 		"pmemory": 1,
 		"prodagain": 0,
-		"pwmhz": 3000,
+		"pwmhz": 2000,
 		"r_lv": 1,
-		"r_pin": 8,
-		"rgbt": 10,
+		"r_pin": 6,
+		"rgbt": 8,
 		"rstbr": 50,
 		"rstcor": "c",
 		"rstnum": 3,
 		"rsttemp": 0,
 		"title20": 1,
 		"w_lv": 1,
-		"w_pin": 6,
+		"w_pin": 8,
 		"wfcfg": "spcl_auto",
 		"wfct": 3,
-		"wt": 20
+		"wt": 13
 	}
 }

@@ -1,21 +1,21 @@
 {
-	"manufacturer": "Feit Electric",
-	"name": "LEDR6/RGBW/AG 6in RGBCT Downlight (CBU/BK7231N) v1.0.3",
-	"key": "keymvpc73guk4ycy",
+	"manufacturer": "Feit",
+	"name": "LEDR6/RGBW/AG 6in RGBCT Downlight (WB3L/BK7231T) v1.0.3",
+	"key": "keydpkw438xwpdtm",
 	"ap_ssid": "SmartLife",
 	"github_issues": [],
 	"image_urls": [],
 	"profiles": [
-		"oem-bk7231n-light5-hailai-1.0.3-sdk-2.3.1-40.00"
+		"oem-bk7231s-light-ty-olddp-1.0.3-sdk-2.0.0-30.05"
 	],
 	"schemas": {
-		"000003h8gm": [
+		"000001dk4r": [
 			{
 				"mode": "rw",
 				"property": {
 					"type": "bool"
 				},
-				"id": 20,
+				"id": 1,
 				"type": "obj"
 			},
 			{
@@ -25,35 +25,38 @@
 						"white",
 						"colour",
 						"scene",
-						"music"
+						"scene_1",
+						"scene_2",
+						"scene_3",
+						"scene_4"
 					],
 					"type": "enum"
 				},
-				"id": 21,
+				"id": 2,
 				"type": "obj"
 			},
 			{
 				"mode": "rw",
 				"property": {
-					"min": 10,
-					"max": 1000,
+					"min": 25,
+					"max": 255,
 					"scale": 0,
 					"step": 1,
 					"type": "value"
 				},
-				"id": 22,
+				"id": 3,
 				"type": "obj"
 			},
 			{
 				"mode": "rw",
 				"property": {
 					"min": 0,
-					"max": 1000,
+					"max": 255,
 					"scale": 0,
 					"step": 1,
 					"type": "value"
 				},
-				"id": 23,
+				"id": 4,
 				"type": "obj"
 			},
 			{
@@ -62,7 +65,7 @@
 					"type": "string",
 					"maxlen": 255
 				},
-				"id": 24,
+				"id": 5,
 				"type": "obj"
 			},
 			{
@@ -71,78 +74,61 @@
 					"type": "string",
 					"maxlen": 255
 				},
-				"id": 25,
+				"id": 6,
 				"type": "obj"
 			},
 			{
-				"mode": "wr",
+				"mode": "rw",
 				"property": {
 					"type": "string",
 					"maxlen": 255
 				},
-				"id": 27,
+				"id": 7,
 				"type": "obj"
 			},
 			{
-				"mode": "wr",
+				"mode": "rw",
 				"property": {
 					"type": "string",
 					"maxlen": 255
 				},
-				"id": 28,
+				"id": 8,
 				"type": "obj"
 			},
 			{
-				"mode": "wr",
+				"mode": "rw",
 				"property": {
 					"type": "string",
 					"maxlen": 255
 				},
-				"id": 29,
+				"id": 9,
 				"type": "obj"
 			},
 			{
 				"mode": "rw",
-				"id": 30,
-				"type": "raw"
-			},
-			{
-				"mode": "rw",
-				"id": 31,
-				"type": "raw"
-			},
-			{
-				"mode": "rw",
-				"id": 32,
-				"type": "raw"
-			},
-			{
-				"mode": "rw",
-				"id": 33,
-				"type": "raw"
-			},
-			{
-				"mode": "rw",
-				"id": 210,
-				"type": "raw"
+				"property": {
+					"type": "string",
+					"maxlen": 255
+				},
+				"id": 10,
+				"type": "obj"
 			}
 		]
 	},
 	"device_configuration": {
-		"Jsonver": "1.0.0",
+		"Jsonver": "1.1.6",
 		"b_lv": 1,
-		"b_pin": 6,
+		"b_pin": 26,
 		"brightmax": 100,
 		"brightmin": 10,
 		"c_lv": 1,
-		"c_pin": 8,
+		"c_pin": 7,
 		"cagt": 20,
 		"category": "0505",
 		"cmod": "rgbcw",
 		"colormax": 100,
 		"colormin": 10,
-		"colorpfun": 0,
-		"crc": 32,
+		"crc": 87,
 		"cwmaxp": 100,
 		"cwtype": 1,
 		"defbright": 100,
@@ -157,27 +143,21 @@
 		"gmwb": 75,
 		"gmwg": 70,
 		"gmwr": 100,
-		"irfunc": 0,
-		"module": "CBU",
-		"mutex": 1,
-		"nightled": 0,
-		"notdisturb": 0,
+		"module": "WB3L",
 		"onoffmode": 0,
-		"onofftime": 800,
 		"pmemory": 1,
 		"prodagain": 0,
 		"pwmhz": 3000,
 		"r_lv": 1,
-		"r_pin": 26,
-		"remdmode": 0,
+		"r_pin": 8,
 		"rgbt": 10,
 		"rstbr": 50,
 		"rstcor": "c",
 		"rstnum": 3,
 		"rsttemp": 0,
-		"title20": 0,
+		"title20": 1,
 		"w_lv": 1,
-		"w_pin": 7,
+		"w_pin": 6,
 		"wfcfg": "spcl_auto",
 		"wfct": 3,
 		"wt": 20
